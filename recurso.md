@@ -37,11 +37,15 @@ Se souber o tipo de recurso, prossiga direto. Se não, identifique o recurso ade
 
 | Recurso | Cabimento | Prazo |
 |---------|-----------|-------|
-| **Apelação Criminal** | Sentença condenatória ou absolutória | 5 dias |
-| **RESE** (Recurso em Sentido Estrito) | Decisões do art. 581 CPP | 5 dias |
-| **Embargos de Declaração** | Omissão, contradição, obscuridade | 2 dias |
+| **Apelação Criminal** | Sentença condenatória ou absolutória | 5 dias corridos |
+| **RESE** (Recurso em Sentido Estrito) | Decisões do art. 581 CPP | 5 dias corridos |
+| **Embargos de Declaração** | Omissão, contradição, obscuridade | 2 dias corridos |
 | **Habeas Corpus** | Coação ilegal à liberdade de locomoção | Sem prazo |
-| **Recurso Ordinário Constitucional** | HC/MS denegados em 2ª instância | 5 dias |
+| **Recurso Ordinário Constitucional** | HC/MS denegados em 2ª instância | 5 dias corridos |
+| **Recurso Especial (REsp)** | Violação de lei federal — STJ | 15 dias corridos |
+| **Recurso Extraordinário (RE)** | Violação constitucional — STF | 15 dias corridos |
+| **Agravo em REsp/RE** | REsp/RE inadmitido na origem | 15 dias corridos |
+| **Embargos de Divergência** | Divergência entre turmas do STJ/STF | 15 dias corridos |
 
 > **Atenção:** Prazos penais são em **dias corridos**, salvo exceções.
 
